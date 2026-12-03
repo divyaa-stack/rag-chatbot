@@ -1,0 +1,8 @@
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+langchain-openai>=0.2   # used when OPENAI_API_KEY is set
+scikit-learn>=1.4
+numpy>=1.26
+pypdf>=4.0
+streamlit>=1.35
+pytest>=8.0
